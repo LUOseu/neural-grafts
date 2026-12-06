@@ -1,0 +1,9 @@
+[project]
+name = "neural-grafts"
+version = "0.1.0"
+description = "Prefix-Frozen Suffix RLVR, BF16 Physical Merging, and Same-Pass Exit Readout for 7B/8B Reasoning"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,1 @@
+{"model_load_and_vector_transfer_s":6.277664602006553,"warmup":[{"variant":"base","wall_s":0.8322647829918424,"max_new_tokens":16}],"gpu_uuid":"GPU-c2315efa-1eda-22b3-3fea-3afe285fa62a","contract_sha256":"a7e0ec6cef5bbd479008a51d19229bd11e37cf3fa88a5ef5308ae2ce9ece3862","devices":1}

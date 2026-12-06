@@ -1,0 +1,42 @@
+{
+  "CAA": {
+    "repo_url": "https://github.com/nrimsky/CAA.git",
+    "commit_sha": "5dabbbd9a0bca5f25e174501e959de378806aa48"
+  },
+  "CISC": {
+    "repo_url": "https://github.com/taubenfeld/CISC.git",
+    "commit_sha": "40011d9745662612ec125683eae47a1e6572b0bb"
+  },
+  "ITI": {
+    "repo_url": "https://github.com/likenneth/honest_llama.git",
+    "commit_sha": "2c6b2179be7b5aa8f0a171688cf9e01b812ca327"
+  },
+  "ROAST": {
+    "repo_url": "https://github.com/TomySu404/ORBIT.git",
+    "commit_sha": "5aa28745cea47fa479bae96a3e506a82b17cb432"
+  },
+  "RandOpt": {
+    "repo_url": "https://github.com/sunrainyg/RandOpt.git",
+    "commit_sha": "e4c7c29347429ff9e10108065efd285f46611fee"
+  },
+  "ReProbe": {
+    "repo_url": "https://github.com/ReProbe/ReProbe.git",
+    "commit_sha": "fac0c16da74d55f71cc9fa469cc08e88c9604ee4"
+  },
+  "RepE": {
+    "repo_url": "https://github.com/andyzoujm/representation-engineering.git",
+    "commit_sha": "5455d8a375d5fb1cb191f9ebcd089b7c21e9a31e"
+  },
+  "logit-psv": {
+    "repo_url": "https://github.com/kyutai-labs/logit-psv.git",
+    "commit_sha": "a5551304090c613223875f67e3498f2062a4980e"
+  },
+  "peft": {
+    "repo_url": "https://github.com/huggingface/peft.git",
+    "commit_sha": "3c7b6e7f0252cb18386d86b056a9b100a8160792"
+  },
+  "vllm": {
+    "repo_url": "https://github.com/vllm-project/vllm.git",
+    "commit_sha": "3015d5634e74d59704e2b39bab0dbe2e6f86a38a"
+  }
+}

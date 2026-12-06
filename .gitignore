@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Large model weights, checkpoints, and raw rollout dumps
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.parquet
+*.jsonl
+*.log
+gpu_runs/
+official_baseline_checkouts/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
